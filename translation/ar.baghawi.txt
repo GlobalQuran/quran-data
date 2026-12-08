@@ -6239,6 +6239,7 @@
 #
 #  Quran Translation
 #  Name: Tafseer Al-Baghawi (Arabic commentary)
+#  Type: tafsir
 #  Translator: Al-Baghawi
 #  Language: Arabic
 #  ID: ar.baghawi

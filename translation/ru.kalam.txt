@@ -6239,7 +6239,7 @@
 #
 #  Quran Translation
 #  Name: Калям Шариф
-#  Translator: Muslim Religious Board of the Republiс of Tatarstan
+#  Translator: Muslim Religious Board of the Republic of Tatarstan
 #  Language: Russian
 #  ID: ru.kalam
 #  Last Update: April 12, 2023
